@@ -29,7 +29,7 @@ return array(
 	'Eloquent'  => 'Laravel\\DB\\Eloquent\\Model',
 	'File'      => 'Laravel\\File',
 	'Form'      => 'Laravel\\Form',
-	'Hash'      => 'Laravel\\Hash',
+	'Hasher'    => 'Laravel\\Hasher',
 	'HTML'      => 'Laravel\\HTML',
 	'Inflector' => 'Laravel\\Inflector',
 	'Input'     => 'Laravel\\Input',
