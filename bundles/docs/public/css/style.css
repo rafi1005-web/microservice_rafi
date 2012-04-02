@@ -55,9 +55,10 @@ td { vertical-align: top; }
 
 body
 {
-	font-family: 'Droid Sans', sans-serif;
-	font-size:11pt;
+	font-family:'Ubuntu', sans-serif;
+	font-size:10pt;
 	color:#555;
+	line-height: 25px;
 }
 
 .wrapper
@@ -77,14 +78,17 @@ body
 
 .wrapper>header h1
 {
-	color:#222;
-	margin:0;
+	font-size: 28pt;
+	font-family: 'Ubuntu';
+	margin: 0 0 10px 0;
+	letter-spacing: 2px;
 }
 
 .wrapper>header h2
 {
 	margin:0;
 	color:#888;
+	letter-spacing: 2px;
 }
 
 .slogan
@@ -97,19 +101,32 @@ body
 	overflow:hidden;
 }
 
-.sidebar
-{
-	width:180px;
-	float:left;
-	font-size:0.9em;
-}
-
 .content
 {
 	width:540px;
 	float:right;
 	border-left:1px solid #eee;
 	padding-left:1.5em;
+}
+
+.content>h1 {
+	font-size: 18pt;
+}
+
+.content>h2 {
+	font-size: 16pt;
+}
+
+.content>h3 {
+	font-size: 14pt;
+}
+
+.content>h4 {
+	font-size: 12pt;
+}
+
+.content>h1:not(:first-child) {
+	margin-top: 30px;
 }
 
 a, a:visited
@@ -124,21 +141,22 @@ a:hover
 	text-decoration:underline;
 }
 
-.menu
+.sidebar
 {
-	list-style-type:none;
-	margin:0;
-	padding:0;
+	width:180px;
+	float:left;
+	font-size:0.9em;
 }
 
-.menu ul
+.sidebar ul
 {
 	list-style-type:none;
 	padding-left:1em;
 	margin:0;
+	padding: 0;
 }
 
-.menu ul li:before
+.sidebar ul li:before
 {
 	content:"\2013";
 	text-decoration:none;
@@ -176,27 +194,34 @@ code
 .com {
   color: #93a1a1;
 }
+
 .lit {
   color: #195f91;
 }
+
 .pun, .opn, .clo {
   color: #93a1a1;
 }
+
 .fun {
   color: #dc322f;
 }
+
 .str, .atv {
   color: #D14;
 }
+
 .kwd, .linenums .tag {
   color: #1e347b;
 }
+
 .typ,
 .atn,
 .dec,
 .var {
   color: teal;
 }
+
 .pln {
   color: #48484c;
 }
@@ -211,7 +236,6 @@ code
 {
 	color:#ccc;
 }
-
 
 /* end ------------------------ */
 
